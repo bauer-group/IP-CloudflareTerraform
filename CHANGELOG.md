@@ -4,6 +4,13 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.2.12](https://github.com/bauer-group/IP-CloudflareTerraform/compare/v0.2.11...v0.2.12) (2026-12-13)
+
+### 🔧 Maintenance
+
+* **deps:** update base image backuphelper [skip ci] ([3c2283c](https://github.com/bauer-group/IP-CloudflareTerraform/commit/3c2283c0cd5453cd4011f57badf925b23a071ae2))
+* synced Dockerfile versions to 0.2.11 [skip ci] ([8a5b013](https://github.com/bauer-group/IP-CloudflareTerraform/commit/8a5b0135cf560f175b283375a5a824ec0247a384))
+
 ## [0.2.11](https://github.com/bauer-group/IP-CloudflareTerraform/compare/v0.2.10...v0.2.11) (2026-12-09)
 
 ### 🔧 Maintenance
